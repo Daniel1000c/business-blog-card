@@ -1,0 +1,96 @@
+/* ==========================================================================
+   GOOGLE FONT IMPORT
+   ========================================================================== */
+/*Lato*/
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+
+/*Poppins*/
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+/* ==========================================================================
+   CSS VARIABLES & RESET
+   ========================================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*ROOT FORMATTING*/
+:root {
+  --site-text: "Lato", sans-serif;
+  --title-text-font: "Poppins", sans-serif;
+  --site-bg-color: #f2f5f9;
+  --title-text-color: #111729;
+  --text-color: #4a5567;
+}
+
+body {
+  background-color: var(--site-bg-color);
+  font-family: var(--site-text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+/*Format titles*/
+h1 {
+  font-family: var(--title-text-font);
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+p {
+  color: var(--text-color);
+}
+
+/* ==========================================================================
+   CARD FORMATTING
+   ========================================================================== */
+.card {
+  background-color: #fff;
+  border-radius: 10px;
+}
+
+/*Format card img*/
+.card > img {
+  width: 100%;
+  object-fit: cover;
+  border-top-left-radius: inherit;
+  border-top-right-radius: inherit;
+  margin-bottom: 10px;
+}
+
+/*Format card text*/
+.card-text {
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+hr {
+  color: var(--text-color);
+}
+
+/*Format author container*/
+.author-container {
+  display: flex;
+  padding: 15px;
+}
+
+/*Format author image*/
+.author-image img {
+  width: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+  background-color: lightgray;
+  padding: 3px;
+}
+
+/*Format author text*/
+.author-information {
+  font-style: normal;
+  font-size: 16px;
+}
